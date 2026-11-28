@@ -1,0 +1,27 @@
+{
+  "name": "todo-app-typescript",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A polished, accessible to-do app in vanilla TypeScript: priorities, due dates, tags, search, drag-and-drop, undo, import/export and dark mode. Zero runtime dependencies.",
+  "author": "Abdullah Alam (https://github.com/abdullah-alam-dev)",
+  "license": "MIT",
+  "homepage": "https://abdullah-alam-dev.github.io/todo-app-typescript/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abdullah-alam-dev/todo-app-typescript.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "serve": "node scripts/serve.mjs",
+    "start": "npm run build && npm run serve"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
