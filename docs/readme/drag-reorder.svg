@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Animated drag and drop: a task card lifts and slides into a new position while priority chips pulse">
+  <title>Drag to reorder</title>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e24"/><stop offset="0.55" stop-color="#171238"/><stop offset="1" stop-color="#2b1030"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="0.5" cy="0" r="0.75">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.35"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-40%" width="140%" height="200%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <style>
+    text{font-family:Inter,Segoe UI,system-ui,-apple-system,Helvetica,Arial,sans-serif}
+    .drag{animation:drag 7s ease-in-out infinite}
+    .shift{animation:shift 7s ease-in-out infinite}
+    .drop{animation:drop 7s ease-in-out infinite}
+    .chip{animation:chip 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes drag{0%,10%{transform:translate(0,0)}20%{transform:translate(34px,-8px) scale(1.015)}45%,78%{transform:translate(34px,88px) scale(1.015)}88%{transform:translate(0,88px)}94%,100%{transform:translate(0,0);opacity:1}}
+    @keyframes shift{0%,22%{transform:translateY(0)}45%,88%{transform:translateY(-88px)}96%,100%{transform:translateY(0)}}
+    @keyframes drop{0%,16%{opacity:0}30%,52%{opacity:1}64%,100%{opacity:0}}
+    @keyframes chip{0%,100%{transform:scale(1)}50%{transform:scale(1.09)}}
+  </style>
+  <rect width="1200" height="470" rx="28" fill="url(#bg3)"/>
+  <rect width="1200" height="470" rx="28" fill="url(#glow3)"/>
+  <text x="150" y="66" font-size="34" font-weight="800" fill="#ffffff">Drag it where it belongs</text>
+  <text x="150" y="98" font-size="19" fill="#c4b5fd">Native drag-and-drop, with a full keyboard alternative</text>
+  
+  <g class="shift">
+    <rect x="150" y="220" width="900" height="72" rx="18" fill="#1a1f42" stroke="#343b78" stroke-width="1.5" />
+    <rect x="150" y="220" width="7" height="72" rx="3" fill="#f59e0b"/>
+    <g fill="#64748b"><circle cx="190" cy="244" r="4"/><circle cx="206" cy="244" r="4"/><circle cx="190" cy="258" r="4"/><circle cx="206" cy="258" r="4"/><circle cx="190" cy="272" r="4"/><circle cx="206" cy="272" r="4"/></g>
+    <text x="240" y="265" font-size="24" font-weight="600" fill="#e7e9ff">Review pull requests</text>
+    <rect x="700" y="240" width="130" height="32" rx="16" fill="#232856"/>
+    <text x="765" y="262" font-size="17" fill="#a5b4fc" text-anchor="middle">#code</text>
+    <g class="chip"><rect x="852" y="240" width="104" height="32" rx="16" fill="#f59e0b" opacity="0.2"/><text x="904" y="262" font-size="16" font-weight="700" fill="#f59e0b" text-anchor="middle">MED</text></g>
+  </g>
+  
+  <g class="">
+    <rect x="150" y="308" width="900" height="72" rx="18" fill="#1a1f42" stroke="#343b78" stroke-width="1.5" />
+    <rect x="150" y="308" width="7" height="72" rx="3" fill="#10b981"/>
+    <g fill="#64748b"><circle cx="190" cy="332" r="4"/><circle cx="206" cy="332" r="4"/><circle cx="190" cy="346" r="4"/><circle cx="206" cy="346" r="4"/><circle cx="190" cy="360" r="4"/><circle cx="206" cy="360" r="4"/></g>
+    <text x="240" y="353" font-size="24" font-weight="600" fill="#e7e9ff">Water the plants</text>
+    <rect x="700" y="328" width="130" height="32" rx="16" fill="#232856"/>
+    <text x="765" y="350" font-size="17" fill="#a5b4fc" text-anchor="middle">#home</text>
+    <g class="chip"><rect x="852" y="328" width="104" height="32" rx="16" fill="#10b981" opacity="0.2"/><text x="904" y="350" font-size="16" font-weight="700" fill="#10b981" text-anchor="middle">LOW</text></g>
+  </g>
+  <rect class="drop" x="150" y="216" width="900" height="80" rx="18" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="10 8"/>
+  
+  <g class="drag">
+    <rect x="150" y="132" width="900" height="72" rx="18" fill="#1a1f42" stroke="#343b78" stroke-width="1.5" filter="url(#shadow)"/>
+    <rect x="150" y="132" width="7" height="72" rx="3" fill="#f43f5e"/>
+    <g fill="#64748b"><circle cx="190" cy="156" r="4"/><circle cx="206" cy="156" r="4"/><circle cx="190" cy="170" r="4"/><circle cx="206" cy="170" r="4"/><circle cx="190" cy="184" r="4"/><circle cx="206" cy="184" r="4"/></g>
+    <text x="240" y="177" font-size="24" font-weight="600" fill="#e7e9ff">Ship release notes</text>
+    <rect x="700" y="152" width="130" height="32" rx="16" fill="#232856"/>
+    <text x="765" y="174" font-size="17" fill="#a5b4fc" text-anchor="middle">#work</text>
+    <g class="chip"><rect x="852" y="152" width="104" height="32" rx="16" fill="#f43f5e" opacity="0.2"/><text x="904" y="174" font-size="16" font-weight="700" fill="#f43f5e" text-anchor="middle">HIGH</text></g>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Animated progress ring filling to complete while active, done, due today and overdue bars grow">
+  <title>Progress ring filling</title>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e24"/><stop offset="0.6" stop-color="#121633"/><stop offset="1" stop-color="#052e2b"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/><stop offset="0.6" stop-color="#4f46e5"/><stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0.22" cy="0.5" r="0.55">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.32"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text{font-family:Inter,Segoe UI,system-ui,-apple-system,Helvetica,Arial,sans-serif}
+    .bigtick{animation:pop 6.5s ease-in-out infinite;transform-origin:270px 225px}
+    .bar{animation:grow 6.5s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}
+    .pulse{animation:pulse 6.5s ease-in-out infinite;transform-origin:270px 225px}
+    @keyframes pop{0%,52%{opacity:0;transform:scale(0.5)}66%,86%{opacity:1;transform:scale(1)}95%,100%{opacity:0;transform:scale(0.5)}}
+    @keyframes grow{0%,10%{transform:scaleX(0)}55%,86%{transform:scaleX(1)}96%,100%{transform:scaleX(0)}}
+    @keyframes pulse{0%,58%{opacity:0;transform:scale(0.92)}70%{opacity:0.55;transform:scale(1.06)}86%,100%{opacity:0;transform:scale(1.14)}}
+  </style>
+  <rect width="1200" height="430" rx="28" fill="url(#bg2)"/>
+  <rect width="1200" height="430" rx="28" fill="url(#glow2)"/>
+  <text x="520" y="70" font-size="34" font-weight="800" fill="#ffffff">The day, at a glance</text>
+  <circle class="pulse" cx="270" cy="225" r="140" fill="none" stroke="#10b981" stroke-width="3"/>
+  <circle cx="270" cy="225" r="118" fill="none" stroke="#232856" stroke-width="26"/>
+  <circle class="ringfill" cx="270" cy="225" r="118" fill="none" stroke="url(#ring)" stroke-width="26" stroke-linecap="round" stroke-dasharray="742" stroke-dashoffset="742" transform="rotate(-90 270 225)">
+    <animate attributeName="stroke-dashoffset" values="742;742;0;0;742" keyTimes="0;0.08;0.62;0.86;1" dur="6.5s" repeatCount="indefinite"/>
+  </circle>
+  <path class="bigtick" d="M218 228 l38 38 l72 -82" fill="none" stroke="#34d399" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="270" y="392" font-size="19" fill="#a5b4fc" text-anchor="middle">progress ring</text>
+  
+  <text x="520" y="140" font-size="20" font-weight="600" fill="#e7e9ff">Active</text>
+  <rect x="680" y="118" width="400" height="24" rx="12" fill="#232856"/>
+  <rect class="bar" x="680" y="118" width="347" height="24" rx="12" fill="#818cf8" style="animation-delay:0s"/>
+  <text x="520" y="206" font-size="20" font-weight="600" fill="#e7e9ff">Done</text>
+  <rect x="680" y="184" width="400" height="24" rx="12" fill="#232856"/>
+  <rect class="bar" x="680" y="184" width="476" height="24" rx="12" fill="#10b981" style="animation-delay:0.25s"/>
+  <text x="520" y="272" font-size="20" font-weight="600" fill="#e7e9ff">Due today</text>
+  <rect x="680" y="250" width="400" height="24" rx="12" fill="#232856"/>
+  <rect class="bar" x="680" y="250" width="212" height="24" rx="12" fill="#f59e0b" style="animation-delay:0.5s"/>
+  <text x="520" y="338" font-size="20" font-weight="600" fill="#e7e9ff">Overdue</text>
+  <rect x="680" y="316" width="400" height="24" rx="12" fill="#232856"/>
+  <rect class="bar" x="680" y="316" width="100" height="24" rx="12" fill="#f43f5e" style="animation-delay:0.75s"/>
+</svg>

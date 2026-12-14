@@ -28,6 +28,12 @@
 
 [📸 Screenshots](#-screenshots) · [🚀 Your first 60 seconds](#-your-first-60-seconds) · [✨ Features](#-features) · [🔑 Keyboard shortcuts](#-keyboard-shortcuts) · [🧠 How it works](#-how-it-works) · [🧱 Architecture](#-architecture) · [⚡ Quickstart](#-quickstart) · [🚧 Honest limitations](#-honest-limitations) · [🧭 Roadmap](#-roadmap) · [📄 License](#-license)
 
+![Animated task list: four tasks with priority chips, tags and due dates check themselves off one by one, each tick drawing in as a strikethrough sweeps across the title](docs/readme/checkoff.svg)
+
+![Animated progress ring filling to complete with a tick, beside active, done, due today and overdue bars growing](docs/readme/progress-ring.svg)
+
+![Animated drag and drop: the high-priority task card lifts, slides down past the next card into its new position, and settles while priority chips pulse](docs/readme/drag-reorder.svg)
+
 </div>
 
 ---
