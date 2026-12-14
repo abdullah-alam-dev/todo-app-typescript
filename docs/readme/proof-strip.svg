@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" role="img" aria-label="Proof strip">
+<title>Proof, not promises</title><defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+<style>
+text{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.cell{animation:cell 6s ease-in-out infinite}@keyframes cell{0%,100%{opacity:.72}50%{opacity:1}}.bar{transform-origin:left center;animation:bar 6s ease-in-out infinite}@keyframes bar{0%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}</style></defs>
+<rect width="1200" height="190" rx="24" fill="url(#bg)"/>
+<text x="600" y="42" text-anchor="middle" font-size="19" font-weight="900" letter-spacing="4" fill="#a5b4fc">PROOF, NOT PROMISES</text>
+<g class="cell" style="animation-delay:0.0s"><rect x="34" y="62" width="168" height="92" rx="18" fill="#1f2937" stroke="#4f46e5"/>
+<text x="118" y="108" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">0</text>
+<text x="118" y="136" text-anchor="middle" font-size="16" fill="#a5b4fc">runtime deps</text>
+<rect class="bar" style="animation-delay:0.0s" x="58" y="146" width="120" height="4" rx="2" fill="#34d399"/></g><g class="cell" style="animation-delay:0.45s"><rect x="226" y="62" width="168" height="92" rx="18" fill="#1f2937" stroke="#4f46e5"/>
+<text x="310" y="108" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">14</text>
+<text x="310" y="136" text-anchor="middle" font-size="16" fill="#a5b4fc">TS modules</text>
+<rect class="bar" style="animation-delay:0.45s" x="250" y="146" width="120" height="4" rx="2" fill="#34d399"/></g><g class="cell" style="animation-delay:0.9s"><rect x="418" y="62" width="168" height="92" rx="18" fill="#1f2937" stroke="#4f46e5"/>
+<text x="502" y="108" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">2,166</text>
+<text x="502" y="136" text-anchor="middle" font-size="16" fill="#a5b4fc">lines of TS</text>
+<rect class="bar" style="animation-delay:0.9s" x="442" y="146" width="120" height="4" rx="2" fill="#34d399"/></g><g class="cell" style="animation-delay:1.35s"><rect x="610" y="62" width="168" height="92" rx="18" fill="#1f2937" stroke="#4f46e5"/>
+<text x="694" y="108" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">20</text>
+<text x="694" y="136" text-anchor="middle" font-size="16" fill="#a5b4fc">undo steps</text>
+<rect class="bar" style="animation-delay:1.35s" x="634" y="146" width="120" height="4" rx="2" fill="#34d399"/></g><g class="cell" style="animation-delay:1.8s"><rect x="802" y="62" width="168" height="92" rx="18" fill="#1f2937" stroke="#4f46e5"/>
+<text x="886" y="108" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">v2.0.0</text>
+<text x="886" y="136" text-anchor="middle" font-size="16" fill="#a5b4fc">release</text>
+<rect class="bar" style="animation-delay:1.8s" x="826" y="146" width="120" height="4" rx="2" fill="#34d399"/></g><g class="cell" style="animation-delay:2.25s"><rect x="994" y="62" width="168" height="92" rx="18" fill="#1f2937" stroke="#4f46e5"/>
+<text x="1078" y="108" text-anchor="middle" font-size="34" font-weight="900" fill="#fff">strict</text>
+<text x="1078" y="136" text-anchor="middle" font-size="16" fill="#a5b4fc">TypeScript</text>
+<rect class="bar" style="animation-delay:2.25s" x="1018" y="146" width="120" height="4" rx="2" fill="#34d399"/></g></svg>
