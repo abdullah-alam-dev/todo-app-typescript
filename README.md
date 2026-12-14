@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="favicon.svg" width="84" height="84" alt="To-Do app icon" />
+<img src="docs/readme/hero-todo.svg" width="100%" alt="Animated cinematic task board: tasks check themselves off with tick draws and strikethrough sweeps while the progress ring fills to 100 percent and confetti bursts — To-Do, but taken seriously" />
 
 # ✅ To-Do List — Vanilla TypeScript
 
@@ -10,6 +10,8 @@
 **built with plain TypeScript, zero runtime dependencies, and no framework at all.**
 
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-GitHub_Pages-4f46e5?style=for-the-badge)](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo)
+&nbsp;
+[![Open app](https://img.shields.io/badge/Open_the_app-no_demo_data-059669?style=for-the-badge)](https://abdullah-alam-dev.github.io/todo-app-typescript/)
 &nbsp;
 [![Deploy](https://github.com/abdullah-alam-dev/todo-app-typescript/actions/workflows/deploy.yml/badge.svg)](https://github.com/abdullah-alam-dev/todo-app-typescript/actions/workflows/deploy.yml)
 
@@ -26,13 +28,13 @@
 
 <sub>`?demo` loads 9 sample tasks on first visit, with dates relative to today — so overdue, today and upcoming states are always visible. Your own tasks never leave your browser.</sub>
 
-[📸 Screenshots](#-screenshots) · [🚀 Your first 60 seconds](#-your-first-60-seconds) · [✨ Features](#-features) · [🔑 Keyboard shortcuts](#-keyboard-shortcuts) · [🧠 How it works](#-how-it-works) · [🧱 Architecture](#-architecture) · [⚡ Quickstart](#-quickstart) · [🚧 Honest limitations](#-honest-limitations) · [🧭 Roadmap](#-roadmap) · [📄 License](#-license)
+[📸 Screenshots](#-screenshots) · [🚀 Your first 60 seconds](#-your-first-60-seconds) · [⌨️ Type like you think](#-type-like-you-think) · [✨ Features](#-features) · [🔑 Keyboard shortcuts](#-keyboard-shortcuts) · [🧠 How it works](#-how-it-works) · [🧱 Architecture](#-architecture) · [⚡ Quickstart](#-quickstart) · [🚧 Honest limitations](#-honest-limitations) · [🧭 Roadmap](#-roadmap) · [📄 License](#-license)
 
 ![Animated task list: four tasks with priority chips, tags and due dates check themselves off one by one, each tick drawing in as a strikethrough sweeps across the title](docs/readme/checkoff.svg)
 
-![Animated progress ring filling to complete with a tick, beside active, done, due today and overdue bars growing](docs/readme/progress-ring.svg)
-
-![Animated drag and drop: the high-priority task card lifts, slides down past the next card into its new position, and settles while priority chips pulse](docs/readme/drag-reorder.svg)
+| Progress, alive | Reorder, your way |
+| :---: | :---: |
+| ![Animated progress ring filling to complete with a tick, beside active, done, due today and overdue bars growing](docs/readme/progress-ring.svg) | ![Animated drag and drop: the high-priority task card lifts, slides down past the next card into its new position, and settles while priority chips pulse](docs/readme/drag-reorder.svg) |
 
 </div>
 
@@ -62,6 +64,18 @@ Open the [**live demo**](https://abdullah-alam-dev.github.io/todo-app-typescript
 5. **50–60s — Break something, safely.** Delete a task. An undo toast appears; <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>Z</kbd> puts it back **in its original position**, without clobbering anything you changed since.
 
 Then press <kbd>?</kbd> for the full shortcuts dialog, and <kbd>T</kbd> to flip between light and dark.
+
+---
+
+## ⌨️ Type like you think
+
+<div align="center">
+
+![Animated quick-add: typing Ship it #work !high tomorrow, parsing chips lighting for tag, priority and date, the card flying into the list, drag reorder and an undo arrow rewinding](docs/readme/quick-add.svg)
+
+</div>
+
+One line in. A fully-formed task out — text, `#tag`, `!priority`, due date. Drag it where it belongs. Delete it by accident? **Undo (20 deep)** puts it back in its exact original position.
 
 ---
 
@@ -97,6 +111,12 @@ Then press <kbd>?</kbd> for the full shortcuts dialog, and <kbd>T</kbd> to flip 
 - **Motion with manners** — subtle enter, exit, check and strike-through animations, all switched off under `prefers-reduced-motion`.
 - **Responsive down to 360 px** — touch devices always show the action buttons.
 - **Accessible by construction** — semantic landmarks, labelled controls, a skip link, `aria-pressed` toggle buttons, a polite live region announcing adds / deletes / moves / undo, focus preserved across re-renders and moved to a sensible neighbour when a task disappears, and a native modal `<dialog>` for shortcuts help.
+
+<div align="center">
+
+![Animated proof strip: 0 runtime deps, 14 TypeScript modules, 2,166 lines, 20 undo steps, v2.0.0, strict TypeScript](docs/readme/proof-strip.svg)
+
+</div>
 
 ### 🔍 Proof, not promises
 
@@ -135,6 +155,12 @@ Every claim above points at the module that implements it:
 Shortcuts are ignored while you're typing in a field, so they never get in the way.
 
 ---
+
+<div align="center">
+
+![Animated checkbox divider travelling along a dotted trail](docs/readme/divider.svg)
+
+</div>
 
 ## 🧠 How it works
 
@@ -269,6 +295,8 @@ This project started as an assignment for the **Saylani Mass IT Training (SMIT)*
 <div align="center">
 
 **Zero dependencies. Fourteen modules. One small app, done properly.** ✅
+
+*Check. Done. Next.*
 
 [**Try the live demo →**](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo)
 
