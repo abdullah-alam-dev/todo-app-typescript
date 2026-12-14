@@ -1,27 +1,38 @@
 <div align="center">
 
-<img src="favicon.svg" width="72" height="72" alt="" />
+<img src="favicon.svg" width="84" height="84" alt="To-Do app icon" />
 
-# To-Do List · Vanilla TypeScript
+# ✅ To-Do List — Vanilla TypeScript
 
-**A fast, accessible task manager built with plain TypeScript: no framework and no runtime dependencies.**
-It has priorities, due dates, tags, instant search, drag-and-drop ordering, undo, JSON import/export and a polished light/dark UI.
+### The humble to-do list, taken seriously.
 
-[![Live demo](https://img.shields.io/badge/Live_demo-GitHub_Pages-4f46e5?style=for-the-badge)](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo)
+**Priorities, due dates, tags, instant search, drag-and-drop, undo and JSON import/export —**
+**built with plain TypeScript, zero runtime dependencies, and no framework at all.**
+
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-GitHub_Pages-4f46e5?style=for-the-badge)](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo)
 &nbsp;
 [![Deploy](https://github.com/abdullah-alam-dev/todo-app-typescript/actions/workflows/deploy.yml/badge.svg)](https://github.com/abdullah-alam-dev/todo-app-typescript/actions/workflows/deploy.yml)
-![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
-![Dependencies](https://img.shields.io/badge/runtime_deps-0-059669)
+
+![Version](https://img.shields.io/badge/version-2.0.0-4f46e5)
+![TypeScript](https://img.shields.io/badge/TypeScript-~5.9.3_strict-3178c6?logo=typescript&logoColor=white)
+![Runtime dependencies](https://img.shields.io/badge/runtime_dependencies-0-059669)
+![Node](https://img.shields.io/badge/Node-%E2%89%A518-339933?logo=node.js&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-64748b)
 
-**[Open the live demo →](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo)**
-<sub>(`?demo` loads sample tasks the first time. Your own tasks stay in your browser.)</sub>
+| **0** runtime deps | **14** TypeScript modules | **2,166** lines of TypeScript | **9** demo tasks | **20** undo steps | **4** screenshots |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+
+### 👉 [**Open the live demo**](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo) 👈
+
+<sub>`?demo` loads 9 sample tasks on first visit, with dates relative to today — so overdue, today and upcoming states are always visible. Your own tasks never leave your browser.</sub>
+
+[📸 Screenshots](#-screenshots) · [🚀 Your first 60 seconds](#-your-first-60-seconds) · [✨ Features](#-features) · [🔑 Keyboard shortcuts](#-keyboard-shortcuts) · [🧠 How it works](#-how-it-works) · [🧱 Architecture](#-architecture) · [⚡ Quickstart](#-quickstart) · [🚧 Honest limitations](#-honest-limitations) · [🧭 Roadmap](#-roadmap) · [📄 License](#-license)
 
 </div>
 
 ---
 
-## Screenshots
+## 📸 Screenshots
 
 | Light | Dark |
 | :---: | :---: |
@@ -31,40 +42,76 @@ It has priorities, due dates, tags, instant search, drag-and-drop ordering, undo
 | :---: | :---: |
 | <img src="screenshots/mobile.png" alt="Responsive mobile layout in dark theme" width="300" /> | <img src="screenshots/shortcuts.png" alt="Keyboard shortcuts dialog" /> |
 
-## Features
+---
 
-**Tasks**
-- Add, edit (inline, or double-click), complete and delete tasks.
-- **Priorities** (low / medium / high), colour-coded with a side stripe and a chip.
-- **Due dates** with *Today*, *Tomorrow* and **Overdue** states that update automatically.
-- **Tags**: type `#work` in the task box. Click a tag chip to filter by it.
-- **Quick-add syntax**: `Ship release notes #work !high` sets the text, tag and priority in one line.
+## 🚀 Your first 60 seconds
 
-**Finding & organising**
-- Filter by **All / Active / Done**, with live counts.
-- **Instant search** across text and tags, with highlighted matches. `#tag` tokens filter by tag.
+Open the [**live demo**](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo) and try this:
+
+1. **0–10s — Look around.** Nine sample tasks are already there: one due today, one overdue, some done. The progress ring and the *active / done / due today / overdue* stats tell the story at a glance.
+2. **10–25s — Type like you think.** In the new-task box, type
+   `Ship release notes #work !high` and press Enter. One line sets the text, the `#work` tag **and** the high priority — no form-filling.
+3. **25–40s — Find anything instantly.** Press <kbd>/</kbd> and search. Matches highlight as you type; a `#tag` token in the query filters by tag. Press <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> to flip between All / Active / Done.
+4. **40–50s — Reorder your way.** Drag a task by its grip — or keep your hands on the keyboard with <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd>.
+5. **50–60s — Break something, safely.** Delete a task. An undo toast appears; <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>Z</kbd> puts it back **in its original position**, without clobbering anything you changed since.
+
+Then press <kbd>?</kbd> for the full shortcuts dialog, and <kbd>T</kbd> to flip between light and dark.
+
+---
+
+## ✨ Features
+
+### 📝 Tasks that carry context
+
+- **Priorities** — low / medium / high, colour-coded with a side stripe and a chip.
+- **Due dates** — *Today*, *Tomorrow* and **Overdue** states that update automatically, with full sentences for screen readers ("Overdue by 2 days").
+- **Tags** — type `#work` in the task box; click a tag chip to filter by it. Up to 10 tags per task, text capped at 500 characters.
+- **Quick-add syntax** — `Ship release notes #work !high` parses text, tags and priority (`!high` / `!med` / `!low`) in one line.
+- **Inline editing** — edit in place or double-click; Enter saves, Esc cancels.
+
+### 🔎 Finding & organising
+
+- **Filter** by All / Active / Done, with live counts.
+- **Instant search** across text and tags, with highlighted matches and `#tag` query tokens.
 - **Sort** by manual order, due date, priority or newest.
-- **Drag-and-drop reordering** (native HTML5 DnD), with a **keyboard alternative**: use the arrow keys on the grip handle, or <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> anywhere in a task.
+- **Drag-and-drop reordering** (native HTML5 DnD) with a full **keyboard alternative** — arrow keys on the grip handle, or <kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> anywhere in a task. Keyboard moves are relative to *visible* neighbours, so they behave sensibly while a filter or search is active.
 
-**Safety nets**
-- An **undo toast** after deleting, clearing completed or importing. <kbd>Ctrl</kbd>+<kbd>Z</kbd> also works. Undo puts tasks back in their original position without overwriting later changes.
-- **Export / import** as JSON. Imports are validated, merged by id, and can be undone.
-- **Data migration**: tasks saved by the original v1 app (`{ id, text, completed }`) are upgraded on first load, so returning users don't lose anything.
-- Changes sync across open tabs.
+### 🛟 Safety nets
 
-**Polish**
-- A progress ring and stats (active, done, due today, overdue).
-- Light and dark themes that follow the OS until you pick one, with no flash on load.
-- Subtle enter, exit, check and strike-through animations, all turned off under `prefers-reduced-motion`.
-- Responsive down to 360 px. Touch devices always show the action buttons.
+- **Undo, 20 deep** — after deleting, clearing completed or importing, an undo toast (and <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>Z</kbd>) reverses it. Deleted tasks return to their original index; imports roll back only what they added or replaced.
+- **Validated JSON export / import** — exports carry an `{ app, version: 2, exportedAt, todos }` envelope; imports are size-capped at **2 MB**, validated and normalised entry by entry, merged by id, and undoable. A bare array — even the old v1 shape — is accepted too.
+- **v1 → v2 migration** — tasks saved by the original app (`{ id, text, completed }` under `todo-app-tasks`) are upgraded on first load to the v2 schema (`todo-app:v2`), so returning users lose nothing.
+- **Cross-tab sync** — changes in one open tab appear in the others via the `storage` event.
+- **Defensive storage** — everything read from `localStorage` or an import file is treated as untrusted and normalised; corrupt entries are dropped, never crashed on. Storage failures (e.g. privacy modes) are caught and surfaced, not swallowed silently.
 
-**Accessibility**
-- Semantic landmarks, labelled controls and a skip link.
-- A polite live region announces adds, deletes, moves and undo. Screen readers get full due-date sentences (for example "Overdue by 2 days").
-- Focus is preserved across re-renders and moves to a sensible neighbour when a task disappears.
-- Toggle buttons use `aria-pressed`, the progress ring is a `progressbar` with `aria-valuetext`, and the shortcuts help is a native modal `<dialog>`.
+### 🎨 Polish & accessibility
 
-## Keyboard shortcuts
+- **Progress ring + stats** — active, done, due today, overdue, with the ring exposed as a `progressbar` with `aria-valuetext`.
+- **Light / dark themes** — follow the OS until you pick one, applied before first paint so there is no flash on load.
+- **Motion with manners** — subtle enter, exit, check and strike-through animations, all switched off under `prefers-reduced-motion`.
+- **Responsive down to 360 px** — touch devices always show the action buttons.
+- **Accessible by construction** — semantic landmarks, labelled controls, a skip link, `aria-pressed` toggle buttons, a polite live region announcing adds / deletes / moves / undo, focus preserved across re-renders and moved to a sensible neighbour when a task disappears, and a native modal `<dialog>` for shortcuts help.
+
+### 🔍 Proof, not promises
+
+Every claim above points at the module that implements it:
+
+| Claim | Where it lives |
+| --- | --- |
+| Quick-add `#tag` / `!high` parsing | `src/utils.ts` |
+| Today / Tomorrow / Overdue labels | `src/dates.ts`, `src/render.ts` |
+| Filter, search, sort, stats (pure functions) | `src/selectors.ts` |
+| Undo stack capped at 20, position-restoring undo | `src/store.ts` (`MAX_UNDO = 20`) |
+| 2 MB import cap, validated import/export | `src/io.ts` (`MAX_IMPORT_BYTES`) |
+| v1 → v2 `localStorage` migration, validation | `src/storage.ts` |
+| 9 relative-dated demo tasks | `src/demo.ts` |
+| Drag-and-drop + keyboard reordering | `src/dnd.ts`, `src/store.ts` |
+| Theme, shortcuts, cross-tab sync wiring | `src/main.ts` |
+| Strict compiler settings | `tsconfig.json` |
+
+---
+
+## 🔑 Keyboard shortcuts
 
 | Key | Action |
 | --- | --- |
@@ -81,93 +128,142 @@ It has priorities, due dates, tags, instant search, drag-and-drop ordering, undo
 
 Shortcuts are ignored while you're typing in a field, so they never get in the way.
 
-## Tech stack
+---
 
-- **TypeScript 5** in `strict` mode, plus `noUncheckedIndexedAccess`, `noUnusedLocals`, `noImplicitReturns` and `verbatimModuleSyntax`.
-- **Native ES modules** compiled by `tsc` alone. No bundler, framework or runtime dependencies.
-- **Modern CSS**: custom properties for theming, `color-mix()`, `:has()`, `<dialog>` and reduced-motion support.
-- **Web platform APIs**: localStorage, HTML5 Drag and Drop, `Intl.DateTimeFormat`, Blob/File APIs.
-- **GitHub Actions** builds and deploys to **GitHub Pages**.
+## 🧠 How it works
 
-### Architecture
+A small unidirectional data flow keeps every piece easy to reason about — no framework, just intent-named actions, a subscribe/notify store, and rendering from state:
 
-The app uses a small unidirectional data flow, so each piece stays easy to reason about and test:
-
+```mermaid
+flowchart LR
+    U["👤 User event<br/>(click · key · drag)"] --> M["main.ts<br/>event wiring"]
+    M --> S["store.ts<br/>actions + undo stack"]
+    S --> P["storage.ts<br/>validate · migrate · persist"]
+    P --> L[("localStorage<br/>todo-app:v2")]
+    S --> R["render.ts<br/>safe DOM rendering"]
+    Q["selectors.ts<br/>filter · search · sort · stats"] --> R
+    S --> Q
+    IO["io.ts<br/>JSON import / export"] --> S
+    D["demo.ts<br/>9 sample tasks"] --> S
 ```
-user event ─► main.ts (handlers) ─► store.ts (actions) ─► storage.ts (persist)
-                                          │
-                                          └─► subscribers ─► render.ts (DOM)
-```
 
-- **`store.ts`** holds immutable state and exposes intent-named actions (`addTodo`, `moveWithinView`, `undo`, …).
-- **`selectors.ts`** contains pure functions for filtering, searching, sorting and stats.
-- **`render.ts`** rebuilds the list from state using safe DOM APIs (no `innerHTML` with user data). It also captures and restores focus.
-- **`storage.ts`** validates everything read from localStorage or imported, and migrates the v1 schema.
+- **`store.ts`** holds immutable state and exposes intent-named actions (`addTodo`, `moveWithinView`, `undo`, …). Every mutation persists, then notifies subscribers.
+- **`selectors.ts`** is pure: filtering, searching, sorting and stats are functions of state, with no DOM in sight.
+- **`render.ts`** rebuilds the list from state using safe DOM APIs — no `innerHTML` with user data — and captures/restores focus across re-renders.
+- **`storage.ts`** validates everything it reads and migrates the v1 schema, so bad data degrades gracefully instead of breaking the app.
 
-## Project structure
+**Tech stack:** TypeScript ~5.9.3 in `strict` mode (plus `noUncheckedIndexedAccess`, `noUnusedLocals`, `noImplicitReturns`, `verbatimModuleSyntax` and friends), native ES modules compiled by `tsc` alone — no bundler — modern CSS (custom properties, `color-mix()`, `:has()`, `<dialog>`), and web platform APIs (`localStorage`, HTML5 Drag and Drop, `Intl.DateTimeFormat`, Blob/File). GitHub Actions builds and deploys to GitHub Pages.
+
+---
+
+## 🧱 Architecture
+
+14 focused modules, 2,166 lines of TypeScript, each with one job:
+
+| Module | Lines | Responsibility |
+| --- | ---: | --- |
+| `src/main.ts` | 577 | Entry point: event wiring, shortcuts, theme, animations, cross-tab sync |
+| `src/render.ts` | 411 | DOM rendering, stats/progress ring, focus management |
+| `src/store.ts` | 239 | State, actions, undo stack (cap 20), ordering |
+| `src/storage.ts` | 197 | `localStorage`, validation, v1 → v2 migration |
+| `src/selectors.ts` | 116 | Filter / search / sort / stats (pure) |
+| `src/toast.ts` | 101 | Undo / notice toast |
+| `src/dnd.ts` | 96 | HTML5 drag-and-drop |
+| `src/utils.ts` | 94 | Ids, quick-add parser, helpers |
+| `src/dates.ts` | 87 | Calendar-date helpers (time-zone safe) |
+| `src/types.ts` | 62 | Domain types, guards, limits (500 chars, 10 tags) |
+| `src/io.ts` | 58 | JSON export / import (2 MB cap) |
+| `src/dom.ts` | 55 | Typed element lookups |
+| `src/demo.ts` | 45 | 9 sample tasks for `?demo` |
+| `src/icons.ts` | 28 | Inline SVG icons |
+
+Plus `index.html` (markup, theme pre-paint script, dialog & toast), `styles.css` (1,736 lines: design tokens, light/dark themes, components, animations), `favicon.svg`, and `scripts/serve.mjs` — a zero-dependency local static server.
 
 ```
 todo-app-typescript/
 ├── index.html              # Markup, theme pre-paint script, dialog & toast
 ├── styles.css              # Design tokens, light/dark themes, components, animations
 ├── favicon.svg
-├── src/
-│   ├── main.ts             # Entry point: event wiring, shortcuts, theme, animations
-│   ├── store.ts            # State, actions, undo stack, ordering
-│   ├── selectors.ts        # Filter / search / sort / stats (pure)
-│   ├── render.ts           # DOM rendering + focus management
-│   ├── storage.ts          # localStorage, validation, v1 → v2 migration
-│   ├── dnd.ts              # HTML5 drag-and-drop
-│   ├── toast.ts            # Undo / notice toast
-│   ├── io.ts               # JSON export / import
-│   ├── dates.ts            # Calendar-date helpers (time-zone safe)
-│   ├── demo.ts             # Sample tasks for ?demo
-│   ├── utils.ts            # Ids, quick-add parser, helpers
-│   ├── icons.ts            # Inline SVG icons
-│   ├── dom.ts              # Typed element lookups
-│   └── types.ts            # Domain types & guards
+├── src/                    # 14 TypeScript modules (table above)
 ├── dist/                   # Compiled JS (git-ignored; built in CI)
 ├── scripts/serve.mjs       # Zero-dependency local static server
-├── screenshots/
+├── screenshots/            # light · dark · mobile · shortcuts
 └── .github/workflows/deploy.yml
 ```
 
-## Run locally
+---
 
-Requires **Node.js 18+**.
+## ⚡ Quickstart
+
+Requires **Node.js ≥ 18**. The only dev dependency is TypeScript (~5.9.3); there are **zero runtime dependencies**.
 
 ```bash
 git clone https://github.com/abdullah-alam-dev/todo-app-typescript.git
 cd todo-app-typescript
 npm install
-npm start            # builds, then serves at http://localhost:5173
+npm start            # builds with tsc, then serves at http://localhost:5173
 ```
 
-Open <http://localhost:5173/?demo> to start with sample tasks.
+Open <http://localhost:5173/?demo> to start with the 9 sample tasks.
 
 | Script | What it does |
 | --- | --- |
-| `npm run build` | Type-check and compile `src/` → `dist/` |
-| `npm run watch` | Recompile on save |
-| `npm run typecheck` | Type-check only |
+| `npm start` | Build, then serve at `http://localhost:5173` |
+| `npm run build` | Type-check and compile `src/` → `dist/` (`tsc`) |
+| `npm run watch` | Recompile on save (`tsc --watch`) |
+| `npm run typecheck` | Type-check only (`tsc --noEmit`) |
 | `npm run serve` | Serve the folder (`node scripts/serve.mjs [port]`) |
 
-> Browsers block ES modules on `file://` URLs, so open the app through a local server rather than double-clicking `index.html`.
+> Browsers block ES modules on `file://` URLs, so open the app through the local server rather than double-clicking `index.html`.
 
-## Deployment
+**Deployment:** every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) — `npm ci`, compile with `tsc`, assemble `index.html`, `styles.css`, `favicon.svg`, `dist/` and `screenshots/` into `_site/`, and publish with GitHub Pages. All asset paths are relative, so the app works under the `/todo-app-typescript/` sub-path. On a fork, enable it via **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). It installs dependencies with `npm ci`, compiles with `tsc`, assembles `index.html`, `styles.css`, `favicon.svg`, `dist/` and `screenshots/` into `_site/`, and publishes it with GitHub Pages. All asset paths are relative, so the app works under the `/todo-app-typescript/` sub-path.
+---
 
-To enable it on a fork, go to **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+## 🚧 Honest limitations
 
-## Built for SMIT
+This is a small, deliberately scoped app — here is exactly where its edges are:
 
-This project started as an assignment for the **Saylani Mass IT Training (SMIT)** program. A basic to-do list was then grown into a portfolio piece focused on clean architecture, accessibility and attention to detail.
+- **No automated tests.** There is no test suite in this repo; correctness currently rests on strict TypeScript (`npm run typecheck`), the defensive validation layer, and manual use. Adding unit tests for the pure modules (`selectors.ts`, `storage.ts`, `utils.ts`) is the top roadmap item.
+- **`localStorage` only.** Tasks live in one browser on one device. There is no account, no cloud sync and no sharing — cross-tab sync works only between tabs of the same browser. Use JSON export/import to move data between devices.
+- **Undo is in-memory and scoped.** The 20-step undo stack covers deletes, clear-completed and imports, and it does not survive a page reload. Edits and completions are not undoable.
+- **No reminders, recurrence or subtasks.** Due dates are labels and sort keys, not notifications; repeating tasks and nested checklists are out of scope for now.
+- **Drag-and-drop is HTML5 DnD**, which is pointer-oriented; the keyboard alternative covers reordering without a mouse, and touch devices get always-visible action buttons, but there is no touch-drag gesture.
+- **Import is capped at 2 MB** and tasks at 500 characters / 10 tags — generous for a to-do list, but they are hard limits by design.
 
-## Author
+---
 
-**Abdullah Alam**: [github.com/abdullah-alam-dev](https://github.com/abdullah-alam-dev)
+## 🧭 Roadmap
 
-## License
+Ideas, in rough priority order — none of these exist yet:
+
+- [ ] Unit tests for the pure modules (`selectors`, `storage`, `utils`, `dates`)
+- [ ] Recurring tasks (daily / weekly / monthly)
+- [ ] Optional due-date reminders via the Notification API
+- [ ] Subtasks / checklists within a task
+- [ ] Touch-friendly drag reordering
+- [ ] PWA installability with an offline cache
+
+---
+
+## 🎓 Built for SMIT
+
+This project started as an assignment for the **Saylani Mass IT Training (SMIT)** program. A basic to-do list was then grown — honestly, and without pretending to be a product — into a portfolio piece about clean architecture, accessibility and attention to detail: what happens when you take the smallest possible app and refuse to cut corners on it.
+
+## 👤 Author
+
+**Abdullah Alam** — [github.com/abdullah-alam-dev](https://github.com/abdullah-alam-dev)
+
+## 📄 License
 
 [MIT](LICENSE) © 2026 Abdullah Alam
+
+---
+
+<div align="center">
+
+**Zero dependencies. Fourteen modules. One small app, done properly.** ✅
+
+[**Try the live demo →**](https://abdullah-alam-dev.github.io/todo-app-typescript/?demo)
+
+</div>
